@@ -294,3 +294,11 @@ remote-llm-infra/
     ├── check-health.sh  ← 健康检查
     └── deploy-model.sh  ← 模型部署（TODO）
 ```
+
+---
+
+## 关联项目
+
+- **P4 机器完整部署流程**: `windows-agent-lab/WORKFLOW.md`（Tesla P4 8GB）
+- **本项目**: `remote-llm-infra/`（RTX 3080 12GB）
+- 两套方案架构相同，仅在 GPU 配置上略有差异
